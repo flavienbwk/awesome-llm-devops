@@ -91,3 +91,5 @@ Checked titles are those where products are considered addressing the issue (at 
 - [x] LLM gateway / unified AI routing (EU data residency, GDPR-compliant)
     - 🔐💶🗄#️⃣🖥️ [EURouter](https://eurouter.ai/) - Unified API gateway for 100+ AI models with EU data residency, GDPR compliance, intelligent routing and OpenAI compatibility
     - 🔐🆓🗄#️⃣🖥️ [OpenRouter](https://openrouter.ai/) - Unified API gateway for 400+ AI models with intelligent routing, automatic fallbacks and OpenAI compatibility
+- [ ] Isolated execution sandboxes for AI agents (microVMs, snapshots, live resource scaling)
+    - 🔐🆓🗄#️⃣🖥️ [ChronoVM](https://chronovm.com) - KVM microVM and WebAssembly execution sandboxes for AI agent swarms with sub-10 ms snapshot fork/restore, live CPU/RAM scaling up to 32 vCPU / 64 GiB, MCP server, and deterministic replay
