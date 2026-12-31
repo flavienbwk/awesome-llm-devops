@@ -81,6 +81,7 @@ Checked titles are those where products are considered addressing the issue (at 
 - [ ] Infrastructure exploration (i.e: cost analysis, network description etc...)
     - 🔐🆓📦👨‍💻🖥️ [Amazon Q](https://aws.amazon.com/fr/q/)
     - 🔓💸📦#️⃣ [OpsTower.ai](https://github.com/opstower-ai/llm-opstower)
+    - 🔓🆓📦#️⃣ [MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp) - Local MIT Go stdio MCP server exposing find_vps_plans to filter public KVM NVMe VPS specs and 1/3/6/12-month pricing from catalog.json without API keys or location filters
 - [ ] Infrastructure troubleshooting
     - 🔓💸📦#️⃣ [OpsTower.ai](https://github.com/opstower-ai/llm-opstower)
     - 🔐🆓🗄🖥️ [Sherlocks AI](https://www.sherlocks.ai/) - AI SRE agent that investigates production alerts to a root cause across AWS, GCP, Azure and Kubernetes, and posts the evidence in Slack
